@@ -60,8 +60,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/gnostiko/ready2rip.git
-        tag: v0.6.2
-        commit: d231972282185c19088b1348f23a796245377575
+        tag: v0.6.3
+        commit: 06577a67bd2a9010a0d8c15d4ac44d30f471f203
         x-checker-data:
           type: github
           repo: gnostiko/ready2rip
