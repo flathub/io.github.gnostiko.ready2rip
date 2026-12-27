@@ -8,13 +8,9 @@ finish-args:
   - --share=ipc
   - --socket=fallback-x11
   - --socket=wayland
-  # MusicBrainz / AccurateRip / artwork / lyrics
   - --share=network
-  # Optical drive access for cd-paranoia rip and eject/ioctl
   - --device=all
-  # Default output directory (custom folders via FileChooser portal)
   - --filesystem=xdg-music
-  # Optical media / volume detection
   - --talk-name=org.gtk.vfs.*
   - --filesystem=xdg-run/gvfsd
 cleanup:
